@@ -1,8 +1,6 @@
 ## Hi there 👋
 
-## My repositories
 
-- [todorovtt](https://github.com/todorovtt/todorovtt)
 - [NvChad](https://github.com/todorovtt/NvChad)
 - [zensh](https://github.com/todorovtt/zensh)
 - [neovim-cpp](https://github.com/todorovtt/neovim-cpp)
